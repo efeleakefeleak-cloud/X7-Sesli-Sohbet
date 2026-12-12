@@ -1,0 +1,12 @@
+.gradle/
+build/
+**/build/
+local.properties
+*.log
+*.apk
+*.aab
+*.jks
+*.keystore
+.env
+MainActivity.yedek.java
+MainActivity_yedek.java
