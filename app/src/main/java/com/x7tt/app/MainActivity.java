@@ -35,6 +35,7 @@ public class MainActivity extends Activity {
         bio = prefs.getString("bio", "X7 TT kullanıcısı");
         photo = prefs.getString("photo", "");
         startActivity(new Intent(this, VoiceRoomsActivity.class));
+        finish();
     }
 
     GradientDrawable shape(int color, int radius) {
